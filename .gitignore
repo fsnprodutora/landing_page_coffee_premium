@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor Directories
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+*.env.local
+
+# Build Output
+dist/
+build/
+
+# Zipped Archives
+*.zip

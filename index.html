@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Coffee Premium - Experiência sensorial em cada xícara. Cafeteria de luxo com grãos especiais.">
+    <title>Coffee Premium | Experiência de Luxo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Container for the scroll-based animation area -->
+    <!-- We make this tall so the user has space to scroll while we animate the sequence -->
+    <div class="scroll-sequence-container">
+        <section id="hero" class="hero-sticky">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Coffee Premium</h1>
+                <p class="hero-subtitle">Experiência sensorial em cada xícara</p>
+                <a href="#about" class="cta-button">Descubra o Sabor</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Nossa Origem</h2>
+                    <div class="decorative-line"></div>
+                    <p>Nossa jornada começa nas terras altas da Etiópia, onde cada grão é selecionado manualmente para
+                        garantir a perfeição.</p>
+                    <p>Com uma torra artesanal e precisa, revelamos notas sensoriais complexas que transformam cada gole
+                        em uma experiência inesquecível.</p>
+                </div>
+                <div class="">
+                    <!-- Placeholder for image, or use one of the frames statically if needed -->
+                    <img src="images/nossa-origem.png" alt="Nossa Origem" title="Coffee Premium" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section benefits-section">
+        <div class="container">
+            <h2 class="section-title center">Diferenciais</h2>
+            <div class="decorative-line center"></div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="icon">☕</div>
+                    <h3>100% Arábica</h3>
+                    <p>Grãos selecionados de altíssima qualidade.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">✨</div>
+                    <h3>Torra Artesanal</h3>
+                    <p>Processo cuidadoso para ressaltar o sabor.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🌍</div>
+                    <h3>Origem Certificada</h3>
+                    <p>Procedência garantida das melhores regiões.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🛡️</div>
+                    <h3>Frescor Garantido</h3>
+                    <p>Embalagem que preserva todas as notas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title center">Galeria</h2>
+            <div class="decorative-line center"></div>
+            <div class="gallery-grid">
+                <!-- Using some frames as gallery images for demonstration -->
+                <div class="gallery-item">
+                    <img src="images/coffe-premium-01.png" alt="Café processo" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Ver Mais</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/coffee-premium-02.png" alt="Grãos selecionados" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Ver Mais</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/coffee-premium-03.png" alt="Torra perfeita" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Ver Mais</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Ampliada">
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-form-container">
+                    <h3>Entre em Contato</h3>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Seu Nome" required>
+                        <input type="email" placeholder="Seu E-mail" required>
+                        <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Visite-nos</h3>
+                    <p><strong>Endereço:</strong> Rua do Café, 123 - Jardins, São Paulo</p>
+                    <p><strong>Telefone:</strong> (11) 99999-9999</p>
+                    <p><strong>Email:</strong> contato@coffeepremium.com</p>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">WhatsApp</a>
+                    </div>
+                    <!-- Map Container -->
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197586021579!2d-46.662327184407!3d-23.56134958468297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59ceb1eb771f%3A0xe904f6a669744da1!2sJardins%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Coffee Premium. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
